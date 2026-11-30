@@ -1,3 +1,25 @@
+# [2.2.0](https://github.com/Jaganath-MSJ/CalendarSimple/compare/v2.1.1...v2.2.0) (2026-11-30)
+
+### Bug Fixes
+
+- backport layout, header, scroll and event-validation fixes from calendar-simple-native ([8f6ec26](https://github.com/Jaganath-MSJ/CalendarSimple/commit/8f6ec26a6e228f575afabebb10278d22ce49a76e))
+- backport prop sync, sizing, DST layout and style guards ([0155491](https://github.com/Jaganath-MSJ/CalendarSimple/commit/015549143d614243497c5def60b87b46d0e82a27))
+- branch review fixes for drag, zoom, keys and rrule ([4b0423b](https://github.com/Jaganath-MSJ/CalendarSimple/commit/4b0423bd6bb88807142f09e76efee4d39ad83a4f))
+- **build:** make require() work with a .cjs bundle and CJS types ([9410893](https://github.com/Jaganath-MSJ/CalendarSimple/commit/9410893863ca410224b8c304bb3fcb445b62cb10))
+- **deps:** bump zod to 4.6.7 to patch GHSA-mrhx-c7xc-m3w5 ([9b22016](https://github.com/Jaganath-MSJ/CalendarSimple/commit/9b22016d369e381badfeb0e0a577d4fbb6b994f3))
+- drag focus, selection, Escape and Month row snapping ([4a70363](https://github.com/Jaganath-MSJ/CalendarSimple/commit/4a70363e3594df8292328215fe5ffb1e6ca8b06e))
+- locale month titles and a slimmer package ([55cf87b](https://github.com/Jaganath-MSJ/CalendarSimple/commit/55cf87bafa6c67a3dc57e7e0a1a50660db821414))
+- native light palette, TS<5.4 types, stories and QA cases ([c7408f4](https://github.com/Jaganath-MSJ/CalendarSimple/commit/c7408f444d0274a5e946d8acb354cbc1d3606c3f)), closes [#2563eb](https://github.com/Jaganath-MSJ/CalendarSimple/issues/2563eb) [#1d4ed8](https://github.com/Jaganath-MSJ/CalendarSimple/issues/1d4ed8)
+
+### Features
+
+- add localeMessages, adjacent-today mark and showMorePopover ([5f40cf7](https://github.com/Jaganath-MSJ/CalendarSimple/commit/5f40cf7501420c3d66c3eb4201a8aadd37b8e246))
+- add onDateRangeChange and schedule scroll navigation ([3c15976](https://github.com/Jaganath-MSJ/CalendarSimple/commit/3c15976585a84d9e7f891b1fd492283501834fcf))
+- add recurring events (rrule, exdates) ([2358dc6](https://github.com/Jaganath-MSJ/CalendarSimple/commit/2358dc6d736f45a1838a296818453e07374ef041))
+- add typed events, locale week start and palette tokens ([4e84677](https://github.com/Jaganath-MSJ/CalendarSimple/commit/4e846770bad344504285becd1ba1383615eac5e9))
+- drag to move and resize events ([0faa10c](https://github.com/Jaganath-MSJ/CalendarSimple/commit/0faa10c1bbeea8584c458648c4018acd42e63ebe))
+- keyboard, palette, hour zoom and swipe like native ([73f9eaf](https://github.com/Jaganath-MSJ/CalendarSimple/commit/73f9eaff08a682f25f84836f657358b2f18e49b6))
+
 ## [2.1.1](https://github.com/Jaganath-MSJ/CalendarSimple/compare/v2.1.0...v2.1.1) (2026-10-23)
 
 ### Bug Fixes
